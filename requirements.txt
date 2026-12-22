@@ -1,0 +1,13 @@
+# Testleri çalıştırmak için gerekenler
+pytest>=8.0
+coverage>=7.0
+
+# Test matrisi (Excel) üretmek için
+openpyxl>=3.1
+
+# İsteğe bağlı: rapor, slayt ve grafik üreten betikler için
+python-docx>=1.1
+python-pptx>=1.0
+matplotlib>=3.8
+pandas>=2.0
+pillow>=10.0

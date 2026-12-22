@@ -1,0 +1,25 @@
+# Python önbellek ve test çıktıları (her çalıştırmada yeniden üretilir)
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Rapor / sunum dosyaları (GitHub'a gerek yok)
+proje_raporu1.pdf
+Demo_Sunum_Rehberi.pdf
+SUNUM_PLANI.md
+*.docx
+*.pptx
+
+# Okunan makaleler (telif hakkı nedeniyle paylaşılmaz)
+kaynaklar/
+
+# Rapor için alınan ekran görüntüleri
+gorseller/
+
+# Ortam / editör
+.venv/
+venv/
+.vscode/
+.idea/

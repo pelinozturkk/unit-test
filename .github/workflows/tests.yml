@@ -1,0 +1,24 @@
+name: Testler
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bağımlılıkları kur
+        run: pip install pytest coverage
+
+      - name: Birim testleri ve kod kapsamayı çalıştır
+        # test_demo_failure.py sunum için kasıtlı olarak başarısız bir test içerir, bu yüzden burada çalıştırılmaz
+        run: |
+          coverage run --branch -m pytest tests/test_math_module.py -v
+          coverage report -m --include=math_module.py --fail-under=100
