@@ -94,4 +94,7 @@ Klasördeki `run_all.bat` dosyasına çift tıklayarak tüm testleri, matris ür
 | **9** | Proje raporu | `build_word_report.py`, `fill_report_template.py`, `report_assets/` |
 | **10** | Sunumda canlı gösterim (en az 1 başarılı ve 1 başarısız test) | `tests/test_demo_failure.py`, `demo_sunum.py`, `run_presentation_demo.py` |
 
+## 👥 Proje Ekibi
+Zeynep Buse Gürbüz [@zeynepbusegurbuz9(https://github.com/zeynepbusegurbuz9)]
+
 > **Not:** `tests/test_demo_failure.py` içindeki bir test, hata raporlamayı göstermek için **kasıtlı olarak** başarısızdır. Bu yüzden GitHub Actions yalnızca `tests/test_math_module.py` dosyasını çalıştırır.
